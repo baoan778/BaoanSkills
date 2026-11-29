@@ -1,6 +1,6 @@
 # Development and CI dependencies pinned for reproducible checks. Dependabot
 # proposes reviewed updates; update this file and validate the full CI matrix.
-PyYAML==6.0.3
+PyYAML==6.0.4
 pytest==9.2.0
 # pre-commit 4.7 dropped Python 3.10 support; keep a compatible pin on 3.10.
 pre-commit==4.6.2; python_version < "3.11"
